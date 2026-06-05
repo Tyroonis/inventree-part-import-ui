@@ -1,0 +1,2 @@
+recursive-include part_importer_ui/static *
+recursive-include images *
